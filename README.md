@@ -105,7 +105,7 @@ aml_osdd_helper/
 Clone the repository:
 
 ```bash
-git clone "https://github.com/RohitSingh-04/AML_OSDD_Helper"
+git clone "https://github.com/Rohiyaa/AML_OSDD_Helper"
 cd AML_OSDD_Helper
 ```
 
